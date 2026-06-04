@@ -1,11 +1,16 @@
-# Mathematical Modeling and Application
-This repository contains assignments and code for the Mathematical Modeling and Application course.
+# Mathematical Biology Simulations
 
-## Files
-- Mathematical Modeling assignment_SiyunPark.ipynb
-  - Mathematical modeling assignment using Python
+This project explores stochastic models in biology and population genetics using computational simulations in Python.
 
-## Topics
-- Data analysis
-- Mathematical modeling
-- Python programming
+Topics covered:
+
+- Poisson Process Modeling
+- Mutation Accumulation
+- Moran Process
+- Population Dynamics
+- Extinction and Fixation Analysis
+- Monte Carlo Simulation
+
+Tools:
+
+Python, NumPy, SciPy, Matplotlib
